@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#222}
+header{background:#2e7d32;color:#fff;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:14px 24px}
+header a{color:#fff;text-decoration:none;margin-right:18px}
+main{max-width:1200px;margin:auto;padding:20px;min-height:60vh}
+footer{background:#333;color:#fff;text-align:center;padding:20px;line-height:2}
+h1,h2{text-align:center}
+.banner{background:#ccc linear-gradient(120deg,#8bc34a,#2e7d32);color:#fff;text-align:center;padding:60px 16px}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{border:1px solid #ddd;padding:10px;text-align:center}
+.card img{width:100%;height:190px;object-fit:cover}
+button,.btn{background:#2e7d32;color:#fff;border:0;border-radius:5px;padding:9px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+.cat,.btn.alt{background:orange;color:#fff}.cat.on{background:#e65100}
+input,select{padding:9px;border:1px solid #bbb;border-radius:5px;width:100%}
+form,.box{max-width:560px;margin:16px auto;display:grid;gap:10px;border:1px solid #ddd;border-radius:8px;padding:16px}
+label{display:grid;gap:4px}label.radio{display:flex;gap:8px}label.radio input{width:auto}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #ddd;padding:8px;text-align:left}
+.scroll{overflow-x:auto}.qr{max-width:280px;width:100%;justify-self:center}.warn{color:#b71c1c}
+.badge{display:inline-block;background:#e8f5e9;color:#1b5e20;border-radius:12px;padding:4px 10px;margin:2px;font-size:13px}.badge.off{background:#eee;color:#555}.badge.gov{background:#e3f2fd;color:#0d47a1}
